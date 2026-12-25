@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BHARAT भारत — A Living Civilization</title>
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono & Tiro Devanagari Sanskrit -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Subtle Khadi Paper Texture Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       TOP NAVIGATION BAR & HAMBURGER BUTTON
+       ========================================================= -->
+  <header class="navbar">
+    <div class="brand">
+      Bharat <span class="brand-sanskrit">भारत</span>
+    </div>
+    <div class="nav-actions">
+      <a href="#mulam" class="pill-btn nav-cta">Enter Exhibition</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       FULL-SCREEN NAVIGATION DRAWER
+       ========================================================= -->
+  <nav class="nav-drawer" id="navDrawer" aria-label="Exhibition Sections">
+    <div class="drawer-list">
+      <a href="#mulam" class="drawer-link">
+        <span class="drawer-num">01</span>
+        <span class="drawer-sanskrit">मूलम्</span>
+        <span class="drawer-english">Civilizational Roots</span>
+      </a>
+      <a href="#shilpam" class="drawer-link">
+        <span class="drawer-num">02</span>
+        <span class="drawer-sanskrit">कला</span>
+        <span class="drawer-english">Architecture &amp; Craft</span>
+      </a>
+      <a href="#samskriti" class="drawer-link">
+        <span class="drawer-num">03</span>
+        <span class="drawer-sanskrit">चेतना</span>
+        <span class="drawer-english">Cultural Ethos</span>
+      </a>
+      <a href="#vijnanam" class="drawer-link">
+        <span class="drawer-num">04</span>
+        <span class="drawer-sanskrit">विज्ञानम्</span>
+        <span class="drawer-english">Scientific Contributions</span>
+      </a>
+      <a href="#vishvam" class="drawer-link">
+        <span class="drawer-num">05</span>
+        <span class="drawer-sanskrit">विश्वम्</span>
+        <span class="drawer-english">Global Impact</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION (OPENING STATEMENT & MAHĀ UPANIṢAD SHLOKA)
+       ========================================================= -->
+  <section id="hero" class="chapter"
+    data-bg="#faf6ee" data-text="#101942" data-accent="#d94e07">
+
+    <!-- Left Column: Monumental Headline -->
+    <div class="hero-left">
+      <h1 class="hero-headline">
+        A Living<br />
+        <em>Civilization</em>.
+      </h1>
+      <a href="#mulam" class="pill-btn">Explore the Exhibition</a>
+    </div>
+
+    <!-- Right Column: Deep Indigo Shloka Card -->
+    <div class="hero-right">
+      <span class="sanctuary-tag">Mahā Upaniṣad • VI.72</span>
+
+      <div class="shloka-sanskrit">
+        अयं निजः परो वेति गणना लघुचेतसाम् ।<br />
+        उदारचरितानां तु वसुधैव कुटुम्बकम् ॥
+      </div>
+
+      <div class="shloka-translation">
+        “To divide the world into ‘mine’ and ‘theirs’ is the way of small minds; for those of noble character, the entire Earth is one family.”
+      </div>
+    </div>
+
+    <!-- Bottom Strip: Quick-Jump Cards to All 5 Pillars -->
+    <div class="pancha-strip">
+      <a href="#mulam" class="pancha-box">
+        <span class="pancha-label">01 // Roots</span>
+        <span class="pancha-sanskrit">मूलम्</span>
+        <span class="pancha-phonetic">Moo-lam</span>
+        <div class="pancha-value">Civilizational Roots</div>
+      </a>
+      <a href="#shilpam" class="pancha-box">
+        <span class="pancha-label">02 // Craft</span>
+        <span class="pancha-sanskrit">कला</span>
+        <span class="pancha-phonetic">Ka-laa</span>
+        <div class="pancha-value">Architecture &amp; Craft</div>
+      </a>
+      <a href="#samskriti" class="pancha-box">
+        <span class="pancha-label">03 // Ethos</span>
+        <span class="pancha-sanskrit">चेतना</span>
+        <span class="pancha-phonetic">Che-ta-naa</span>
+        <div class="pancha-value">Cultural Ethos</div>
+      </a>
+      <a href="#vijnanam" class="pancha-box">
+        <span class="pancha-label">04 // Science</span>
+        <span class="pancha-sanskrit">विज्ञानम्</span>
+        <span class="pancha-phonetic">Vig-yaa-nam</span>
+        <div class="pancha-value">Scientific Contributions</div>
+      </a>
+      <a href="#vishvam" class="pancha-box">
+        <span class="pancha-label">05 // Impact</span>
+        <span class="pancha-sanskrit">विश्वम्</span>
+        <span class="pancha-phonetic">Vish-vam</span>
+        <div class="pancha-value">Global Impact</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PILLAR 01: मूलम् (CIVILIZATIONAL ROOTS)
+       ========================================================= -->
+  <section id="mulam" class="chapter"
+    data-bg="#101942" data-text="#faf6ee" data-accent="#d99b26">
+    <span class="chapter-tag">01 // Civilizational Roots</span>
+
+    <div class="story-copy">
+      <div class="sanskrit-concept">मूलम्</div>
+      <div class="phonetic-guide">Moo-lam</div>
+      <h2>Civilizational Roots</h2>
+      <p>
+        Born from an open spirit of inquiry—the hymns of the Vedas, the dialogues of the Upanishads, and the invention of Zero laid the foundation for human knowledge.
+      </p>
+      <a href="#shilpam" class="pill-btn">Next: कला</a>
+    </div>
+
+    <div class="visual-mosaic">
+      <div class="tile tile-main card-ivory">
+        <span class="badge-pill">Timeless Foundation</span>
+        <div>
+          <div class="tile-title">Vedas, Upanishads &amp; The Concept of Zero</div>
+          <p class="tile-sub">Decimal place value, Sanskrit grammar, and timeless inquiry into consciousness and nature.</p>
+        </div>
+      </div>
+      <div class="tile tile-science card-glass-dark">
+        <span class="badge-pill">Global Seats of Learning</span>
+        <div class="tile-title">Takshashila &amp; Nalanda Universities</div>
+      </div>
+      <div class="tile tile-metric card-brass">
+        <span class="badge-pill">Unbroken Heritage</span>
+        <div class="tile-title">5,000+ Years of Living Memory</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PILLAR 02: कला (ARCHITECTURE & CRAFT)
+       ========================================================= -->
+  <section id="shilpam" class="chapter chapter--reverse"
+    data-bg="#faf6ee" data-text="#101942" data-accent="#8b1e1e">
+    <span class="chapter-tag">02 // Architecture &amp; Craft</span>
+
+    <div class="story-copy">
+      <div class="sanskrit-concept">कला</div>
+      <div class="phonetic-guide">Ka-laa</div>
+      <h2>Architecture &amp; Craft</h2>
+      <p>
+        Where geometry becomes devotion and skill endures across millennia—monolithic rock-cut temples, subterranean stepwell hydrology, rust-resistant metallurgy, and master handloom lineages.
+      </p>
+      <a href="#samskriti" class="pill-btn">Next: चेतना</a>
+    </div>
+
+    <div class="visual-mosaic">
+      <div class="tile tile-main card-indigo">
+        <span class="badge-pill">Sacred Geometry</span>
+        <div>
+          <div class="tile-title">Monolithic Temples &amp; Stepwell Hydrology</div>
+          <p class="tile-sub">Architecture where mathematics, acoustic resonance, and water conservation become enduring stone.</p>
+        </div>
+      </div>
+      <div class="tile tile-science card-glass-light">
+        <span class="badge-pill">Living Lineages</span>
+        <div class="tile-title">Wootz Steel, Bronze Casting &amp; Handlooms</div>
+      </div>
+      <div class="tile tile-metric card-kumkum">
+        <span class="badge-pill">Enduring Proof</span>
+        <div class="tile-title">1,600 Years Without Rust — Delhi Iron Pillar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PILLAR 03: चेतना (CULTURAL ETHOS)
+       ========================================================= -->
+  <section id="samskriti" class="chapter"
+    data-bg="#101942" data-text="#faf6ee" data-accent="#d94e07">
+    <span class="chapter-tag">03 // Cultural Ethos</span>
+
+    <div class="story-copy">
+      <div class="sanskrit-concept">चेतना</div>
+      <div class="phonetic-guide">Che-ta-naa</div>
+      <h2>Cultural Ethos</h2>
+      <p>
+        Guided by unity through diversity, Bharat’s living ethos gifts the world Yoga, Vedanta, classical ragas, sacred dance, and a vibrant pluralistic harmony of 22 official languages.
+      </p>
+      <a href="#vijnanam" class="pill-btn">Next: विज्ञानम्</a>
+    </div>
+
+    <div class="visual-mosaic">
+      <div class="tile tile-main card-saffron">
+        <span class="badge-pill">Inner &amp; Artistic Harmony</span>
+        <div>
+          <div class="tile-title">Yoga, Natya Shastra &amp; Classical Ragas</div>
+          <p class="tile-sub">Timeless disciplines of consciousness, movement, and storytelling cherished across continents.</p>
+        </div>
+      </div>
+      <div class="tile tile-science card-glass-dark">
+        <span class="badge-pill">Many Voices, One Spirit</span>
+        <div class="tile-title">22 Official Languages &amp; Living Festivals</div>
+      </div>
+      <div class="tile tile-metric card-ivory">
+        <span class="badge-pill">Global Embrace</span>
+        <div class="tile-title">Practiced &amp; Celebrated Across 190+ Nations</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PILLAR 04: विज्ञानम् (SCIENTIFIC CONTRIBUTIONS)
+       ========================================================= -->
+  <section id="vijnanam" class="chapter chapter--reverse"
+    data-bg="#faf6ee" data-text="#101942" data-accent="#d94e07">
+    <span class="chapter-tag">04 // Scientific Contributions</span>
+
+    <div class="story-copy">
+      <div class="sanskrit-concept">विज्ञानम्</div>
+      <div class="phonetic-guide">Vig-yaa-nam</div>
+      <h2>Scientific Contributions</h2>
+      <p>
+        An unbroken pursuit of truth across the cosmos—from Aryabhata’s planetary astronomy, Sushruta’s surgical treatises, and Bose-Einstein quantum statistics to ISRO landing near the lunar south pole and studying the Sun.
+      </p>
+      <a href="#vishvam" class="pill-btn">Next: विश्वम्</a>
+    </div>
+
+    <div class="visual-mosaic">
+      <div class="tile tile-main card-indigo">
+        <span class="badge-pill">Space &amp; Quantum Frontier</span>
+        <div>
+          <div class="tile-title">Chandrayaan-3, Aditya-L1 &amp; Quantum Bosons</div>
+          <p class="tile-sub">First nation to touch down near the lunar south pole and orbit Mars on its maiden attempt.</p>
+        </div>
+      </div>
+      <div class="tile tile-science card-glass-light">
+        <span class="badge-pill">Classical Pioneers</span>
+        <div class="tile-title">Aryabhata, Sushruta &amp; Jagadish Chandra Bose</div>
+      </div>
+      <div class="tile tile-metric card-brass">
+        <span class="badge-pill">Historic First</span>
+        <div class="tile-title">First Nation at the Lunar South Pole</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PILLAR 05: विश्वम् (GLOBAL IMPACT)
+       ========================================================= -->
+  <section id="vishvam" class="chapter"
+    data-bg="#101942" data-text="#faf6ee" data-accent="#d99b26">
+    <span class="chapter-tag">05 // Global Impact</span>
+
+    <div class="story-copy">
+      <div class="sanskrit-concept">विश्वम्</div>
+      <div class="phonetic-guide">Vish-vam</div>
+      <h2>Global Impact</h2>
+      <p>
+        Living the ideal of Vasudhaiva Kutumbakam—the entire Earth is one family—Bharat uplifts humanity through open Digital Public Infrastructure, affordable vaccines, and global clean-solar alliances.
+      </p>
+      <a href="#finale" class="pill-btn">Witness the Whole</a>
+    </div>
+
+    <div class="visual-mosaic">
+      <div class="tile tile-main card-ivory">
+        <span class="badge-pill">Digital Public Commons</span>
+        <div>
+          <div class="tile-title">UPI &amp; Sovereign Digital Public Stack</div>
+          <p class="tile-sub">Population-scale open rails transforming financial inclusion across continents.</p>
+        </div>
+      </div>
+      <div class="tile tile-science card-glass-dark">
+        <span class="badge-pill">Humanitarian Leadership</span>
+        <div class="tile-title">Pharmacy of the World &amp; Solar Alliance</div>
+      </div>
+      <div class="tile tile-metric card-saffron">
+        <span class="badge-pill">Global Benchmark</span>
+        <div class="tile-title">14B+ Monthly Real-Time Digital Transactions</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EXHIBITION SEAL: UNLOCKABLE CIVILIZATIONAL STAMPS
+       ========================================================= -->
+  <section id="finale" class="finale-section"
+    data-bg="#faf6ee" data-text="#101942" data-accent="#d94e07">
+    <div class="finale-card">
+      <span class="chapter-tag">Exhibition Complete</span>
+      <h2 id="finale-title">A Living Civilization</h2>
+      <p id="finale-status" class="finale-subtitle">
+        Explore all five domains to unlock the complete civilizational seal.
+      </p>
+
+      <div class="stamps-row">
+        <div class="stamp" data-stamp="mulam">
+          <span class="stamp-sanskrit">मूलम्</span>
+          <small>Roots</small>
+        </div>
+        <div class="stamp" data-stamp="shilpam">
+          <span class="stamp-sanskrit">कला</span>
+          <small>Craft</small>
+        </div>
+        <div class="stamp" data-stamp="samskriti">
+          <span class="stamp-sanskrit">चेतना</span>
+          <small>Ethos</small>
+        </div>
+        <div class="stamp" data-stamp="vijnanam">
+          <span class="stamp-sanskrit">विज्ञानम्</span>
+          <small>Science</small>
+        </div>
+        <div class="stamp" data-stamp="vishvam">
+          <span class="stamp-sanskrit">विश्वम्</span>
+          <small>Impact</small>
+        </div>
+      </div>
+
+      <a href="#hero" class="pill-btn">Return to Top ↑</a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SITE FOOTER: CONTACT & SOCIAL LINKS
+       ========================================================= -->
+  <footer class="site-footer"
+    data-bg="#faf6ee" data-text="#101942" data-accent="#d94e07">
+    <div class="footer-container">
+      <div class="footer-info">
+        <div class="footer-brand">BHARAT <span class="footer-sanskrit">भारत</span></div>
+        <p class="footer-desc">
+          A digital exhibition celebrating Bharat’s civilizational roots, cultural ethos, scientific discoveries, and global leadership.
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <span class="footer-heading">Connect &amp; Contact</span>
+        <div class="social-links">
+          <a href="mailto:yourname@example.com" class="social-link" aria-label="Send Email">Email</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="social-link" aria-label="GitHub Profile">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn Profile">LinkedIn</a>
+          <a href="https://x.com" target="_blank" rel="noopener" class="social-link" aria-label="X Profile">X (Twitter)</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram Profile">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Designed &amp; Built with Pride in Bharat</span>
+      <span>वसुधैव कुटुम्बकम्</span>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
